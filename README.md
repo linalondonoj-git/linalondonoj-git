@@ -39,9 +39,7 @@
 ---
 
 ### 📫 Cómo contactarme
-📧 [linalondono.bio@gmail.com](mailto:linalondono.bio@gmail.com)  
-💼 [LinkedIn](https://www.linkedin.com/in/linalondono)  
-🐍 [Kaggle](https://www.kaggle.com/) 
+💼 [LinkedIn](https://www.linkedin.com/in/lina-londoño-9b731a238/)  
 
 ---
 
